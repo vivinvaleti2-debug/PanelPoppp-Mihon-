@@ -28,11 +28,21 @@ android {
         ]
     }
 
-    buildTypes {
-        release {
-            minifyEnabled false
-        }
+    signingConfigs {
+    release {
+        storeFile file(System.getenv("SIGNING_KEY_FILE") ?: "panelpoppp-release.jks")
+        storePassword System.getenv("STORE_PASSWORD")
+        keyAlias System.getenv("KEY_ALIAS")
+        keyPassword System.getenv("KEY_PASSWORD")
     }
+}
+
+buildTypes {
+    release {
+        minifyEnabled false
+        signingConfig signingConfigs.release
+    }
+}
 
     buildFeatures {
         buildConfig true
