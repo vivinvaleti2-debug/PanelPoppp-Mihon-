@@ -1,0 +1,9 @@
+ext {
+    extName = 'PanelPoppp'
+    pkgName = 'eu.kanade.tachiyomi.extension.en.panelpoppp'
+    extClass = '.PanelPoppp'
+    extVersionCode = 1
+    libVersion = '1.4.4'
+}
+
+apply from: "$rootDir/common.gradle"
