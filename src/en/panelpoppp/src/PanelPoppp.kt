@@ -100,7 +100,7 @@ class PanelPoppp : HttpSource() {
         }
 
         return (0 until pages.length()).map { i ->
-            Page(i, pages.getString(i), null)
+            Page(i, pages.getString(i), pages.getString(i))
         }
     }
 
